@@ -101,17 +101,17 @@
     <p class="sub">36个神奇的颜色实验</p>
     <p>每天5分钟，动手发现颜色的秘密。扫码进入，不用注册，不用下载 App。</p>
     <div class="pills">
-      <span class="pill">适合小学 2–4 年级</span>
-      <span class="pill">欢迎所有小朋友</span>
-      <span class="pill">永久免费</span>
+      <span class="pill">加拿大 6–8 年级</span>
+      <span class="pill">欢迎所有同学</span>
+      <span class="pill">前 3 课免费</span>
       <span class="pill">可跳着学</span>
     </div>
-    <div class="note">给帮忙的爷爷奶奶：点下面任意一课的大色块，就能打开这一课。先从第 01 课开始试一次。</div>
+    <div class="note">选择一课，或先试试色彩实验室。每次只改变一个条件，记录你的发现。</div>
     <a class="bigbtn" href="lesson-01.html">开始第 01 课 · 红色遇见黄色</a>
   </header>
 
   <h2>36 课目录</h2>
-  <p class="lead">孩子可以随便选一课。现在第 01 课可以打开，其余课程标题已排好，视频以后逐课放上。</p>
+  <p class="lead">前 3 课免费，第 4–36 课需输入对应的观看码。</p>
 
   <div class="unit">第一单元 · 颜色会见面</div>
   <div class="grid" id="grid"></div>
@@ -119,7 +119,7 @@
   <footer>
     色彩观察学院 · 儿童色彩实验室<br />
     Color Observation Academy · Kids<br />
-    网站只负责找课。视频放在适合当地打开的地方，第一课先做测试。
+    
   </footer>
 </div>
 <script>
@@ -157,9 +157,9 @@ const lessons = [
   ["31","调一盘今天的天空","linear-gradient(135deg,#b9ddf5,#f6e7c1)", true],
   ["32","调一盘今天的土地","linear-gradient(135deg,#c9844a,#6b4a2e)", true],
   ["33","给家人画一张色卡","linear-gradient(135deg,#e24b3b,#f2c14e,#3d7edb)", true],
-  ["34","颜色小词典","linear-gradient(135deg,#7b5ea7,#f2c14e)", "pending"],
-  ["35","我和颜色的一天","linear-gradient(135deg,#3c9a6a,#3d7edb)", "pending"],
-  ["36","我的色彩小画展","linear-gradient(135deg,#e24b3b 0%,#f2c14e 40%,#3c9a6a 70%,#3d7edb 100%)", "pending"]
+  ["34","颜色小词典","linear-gradient(135deg,#7b5ea7,#f2c14e)", true],
+  ["35","我和颜色的一天","linear-gradient(135deg,#3c9a6a,#3d7edb)", true],
+  ["36","我的色彩小画展","linear-gradient(135deg,#e24b3b 0%,#f2c14e 40%,#3c9a6a 70%,#3d7edb 100%)", true]
 ];
 const grid = document.getElementById("grid");
 lessons.forEach(([n, title, bg, ready]) => {
@@ -177,6 +177,6 @@ lessons.forEach(([n, title, bg, ready]) => {
   grid.appendChild(a);
 });
 </script>
-<script src="play.js"></script>
+<script src="play.js?v=36"></script>
 </body>
 </html>
