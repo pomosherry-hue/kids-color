@@ -86,7 +86,30 @@
     $('.top').after(heading);
     document.body.append(lab);
   }
+  const gate = document.createElement('form');
+  if (window.unlockEpisode) {
+    gate.style.cssText = 'text-align:center;padding:20px;line-height:2';
+    gate.innerHTML = '<label><span></span><br><input required autocomplete="off" style="font:18px monospace;width:155px;padding:10px"></label> <button style="font:18px sans-serif;padding:10px"></button><div role="status"></div>';
+    $('.lesson-heading').after(gate);
+    gate.onsubmit = async event => {
+      event.preventDefault();
+      const status = gate.querySelector('[role=status]');
+      try {
+        if (await window.unlockEpisode(gate.querySelector('input').value)) {
+          gate.remove();
+          render();
+        } else status.textContent = t('观看码不正确，请再试一次。','Incorrect code. Please try again.');
+      } catch {
+        status.textContent = t('请用 HTTPS 打开网站。','Please open the site over HTTPS.');
+      }
+    };
+  }
   function render() {
+    if (window.unlockEpisode) {
+      gate.querySelector('span').textContent = t('请输入本课观看码','Enter this lesson’s access code');
+      gate.querySelector('button').textContent = t('解锁','Unlock');
+      gate.querySelector('[role=status]').textContent = '';
+    }
     document.documentElement.lang = t('zh-CN','en');
     [...bar.children].forEach((b,i) => b.setAttribute('aria-pressed',String(i === Number(english))));
     if (home) {
@@ -95,12 +118,12 @@
       $('.sub').textContent = t('36个神奇的颜色实验','36 Amazing Color Experiments');
       $('.sub + p').textContent = t('每天5分钟，动手发现颜色的秘密。','Discover colors in five minutes a day. No account or app needed.');
       document.querySelectorAll('.pill').forEach((p,i) => {
-        p.textContent = t(['适合小学 2–4 年级','农村家庭图书馆','永久免费','可跳着学'][i],['Grades 2–4','Rural Family Library','Always free','Learn in any order'][i]);
+        p.textContent = t(['适合小学 2–4 年级','欢迎所有小朋友','永久免费','可跳着学'][i],['Grades 2–4','All children welcome','Always free','Learn in any order'][i]);
       });
       $('.note').textContent = t('点大色块看视频，或在下方玩游戏。','Tap a large color card to watch a lesson, or try a game below.');
       $('.bigbtn').textContent = t('开始第 01 课 · 红色遇见黄色','Start lesson 01 · Red Meets Yellow');
       $('.wrap > h2').textContent = t('36 课目录','All 36 lessons');
-      $('.lead').textContent = t('视频为中文，第32课可切换中英文。','Videos are in Mandarin. Lesson 32 also has English audio and captions.');
+      $('.lead').textContent = t('前3课免费开放，从第4课起每课需输入对应的观看码。视频为中文，第32课可切换中英文。','Lessons 1–3 are open. From lesson 4, enter the code for each video. Videos are in Mandarin. Lesson 32 also has English audio and captions.');
       $('.unit').hidden = true;
       $('footer').textContent = t('色彩观察学院 · 儿童色彩实验室','Color Observation Academy · Kids');
       document.querySelectorAll('.card').forEach((card,i) => {
@@ -108,14 +131,14 @@
         card.querySelector('h3').textContent = t(title,titles[i]);
         card.querySelector('.meta span').textContent = t('第 '+n+' 课','Lesson '+n);
         card.querySelector('.meta span:last-child').textContent = ready === true ?
-          (n === '32' ? '中文 / English' : t('可以播放','Watch')) :
+          (Number(n) >= 4 ? t('需观看码','Code required') : t('可以播放','Watch')) :
           ready === 'pending' ? t('待确认','Pending') : t('即将开放','Coming soon');
       });
     } else {
       document.title = t(original,'Lesson '+number+' · '+titles[Number(number)-1]);
       $('.top a').textContent = t('← 返回','← Lessons');
       $('.lesson-heading').textContent = document.title + (number === '32' ? '' : t('',' · Mandarin audio'));
-      if ($('#btn-en')) {
+      if (!window.unlockEpisode && $('#btn-en')) {
         $('.hint').textContent = t('上方按钮切换音轨和字幕','Use the buttons above for audio and captions.');
         $(t('#btn-zh','#btn-en')).click();
       }
