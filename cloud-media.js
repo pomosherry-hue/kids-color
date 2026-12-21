@@ -125,7 +125,7 @@
       if (!state.usingCloud || !state.local) return;
       state.usingCloud = false;
       state.clearStall();
-      showNotice(video, '正在试试本站备份…');
+      showNotice(video, document.documentElement.lang === 'en' ? 'Trying the backup…' : '正在试试本站备份…');
       var t = video.currentTime || 0;
       setSrc(video, state.local);
       video.load();
@@ -164,3 +164,9 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 })(window);
+
+if (/\/lesson-\d\d(-bilingual)?\.html$/.test(location.pathname)) {
+  const playScript = document.createElement('script');
+  playScript.src = 'play.js';
+  document.head.append(playScript);
+}
