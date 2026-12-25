@@ -1,0 +1,2198 @@
+[
+  {
+    "id": "01",
+    "title": "Red Meets Yellow",
+    "audio": "narration/lesson-01.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.8733,
+        "image": "frames/01/1.svg",
+        "caption": "Can one drop turn red paint orange?"
+      },
+      {
+        "start": 2.8733,
+        "end": 9.14,
+        "image": "frames/01/2.svg",
+        "caption": "Get red and yellow paint, paper, water, a brush and a palette."
+      },
+      {
+        "start": 9.14,
+        "end": 13.1783,
+        "image": "frames/01/3.svg",
+        "caption": "Paint a red square. Use it to compare your mixes."
+      },
+      {
+        "start": 13.1783,
+        "end": 17.026600000000002,
+        "image": "frames/01/4.svg",
+        "caption": "Add a tiny dot of yellow to red. What changed?"
+      },
+      {
+        "start": 17.026600000000002,
+        "end": 20.35165,
+        "image": "frames/01/5.svg",
+        "caption": "Add more yellow. Is the orange brighter?"
+      },
+      {
+        "start": 20.35165,
+        "end": 23.0933,
+        "image": "frames/01/6.svg",
+        "caption": "Which of your three colours looks warmest?"
+      },
+      {
+        "start": 23.0933,
+        "end": 26.7183,
+        "image": "frames/01/7.svg",
+        "caption": "Paint three samples. Label how much yellow you used."
+      },
+      {
+        "start": 26.7183,
+        "end": 31.0283,
+        "image": "frames/01/8.svg",
+        "caption": "The mix of red and yellow changed the hue, or colour family."
+      },
+      {
+        "start": 31.0283,
+        "end": 36.4966,
+        "image": "frames/01/9.svg",
+        "caption": "Which red matches your mix best, an apple, a flower or a maple leaf?"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Yellow Meets Blue",
+    "audio": "narration/lesson-02.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.6167,
+        "image": "frames/02/1.svg",
+        "caption": "What will you get if you mix yellow and blue?"
+      },
+      {
+        "start": 2.6167,
+        "end": 7.4,
+        "image": "frames/02/2.svg",
+        "caption": "Get yellow and blue paint, clean water, paper and a brush."
+      },
+      {
+        "start": 7.4,
+        "end": 11.3167,
+        "image": "frames/02/3.svg",
+        "caption": "Paint each colour on its own. Which looks stronger?"
+      },
+      {
+        "start": 11.3167,
+        "end": 15.605,
+        "image": "frames/02/4.svg",
+        "caption": "Add a dot of blue to yellow. Look for yellow-green."
+      },
+      {
+        "start": 15.605,
+        "end": 20.6,
+        "image": "frames/02/5.svg",
+        "caption": "Add another dot of the same size. How has the green changed?"
+      },
+      {
+        "start": 20.6,
+        "end": 24.556649999999998,
+        "image": "frames/02/6.svg",
+        "caption": "Add a little more blue. Did the mix get darker?"
+      },
+      {
+        "start": 24.556649999999998,
+        "end": 29.95165,
+        "image": "frames/02/7.svg",
+        "caption": "Sort the samples from yellow to blue. Where would a spruce needle fit?"
+      },
+      {
+        "start": 29.95165,
+        "end": 34.614999999999995,
+        "image": "frames/02/8.svg",
+        "caption": "The paints you choose and how much you use both affect the green."
+      },
+      {
+        "start": 34.614999999999995,
+        "end": 38.4167,
+        "image": "frames/02/9.svg",
+        "caption": "Label four mixes. Can you make your favourite again?"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Red Meets Blue",
+    "audio": "narration/lesson-03.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.765,
+        "image": "frames/03/1.svg",
+        "caption": "How many purples can you make with red and blue?"
+      },
+      {
+        "start": 2.765,
+        "end": 8.44665,
+        "image": "frames/03/2.svg",
+        "caption": "Get both paints, a brush, water, white paper and a clean palette."
+      },
+      {
+        "start": 8.44665,
+        "end": 12.155,
+        "image": "frames/03/3.svg",
+        "caption": "Which colour will stand out if you mix equal amounts?"
+      },
+      {
+        "start": 12.155,
+        "end": 16.51165,
+        "image": "frames/03/4.svg",
+        "caption": "Mix a little blue into red. Is it reddish purple yet?"
+      },
+      {
+        "start": 16.51165,
+        "end": 20.34665,
+        "image": "frames/03/5.svg",
+        "caption": "Add a second dot of blue. Compare the two samples."
+      },
+      {
+        "start": 20.34665,
+        "end": 25.09165,
+        "image": "frames/03/6.svg",
+        "caption": "Try more blue than red. Does the violet look cooler or darker?"
+      },
+      {
+        "start": 25.09165,
+        "end": 30.2467,
+        "image": "frames/03/7.svg",
+        "caption": "Line up your samples from red to blue. Which neighbours look alike?"
+      },
+      {
+        "start": 30.2467,
+        "end": 34.760000000000005,
+        "image": "frames/03/8.svg",
+        "caption": "Some paints absorb more light together, making a dull purple."
+      },
+      {
+        "start": 34.760000000000005,
+        "end": 38.09,
+        "image": "frames/03/9.svg",
+        "caption": "Write a recipe for a purple you might see at sunset."
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "title": "How Many Oranges Can You Mix?",
+    "audio": "narration/lesson-04.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.5366999999999997,
+        "image": "frames/04/1.svg",
+        "caption": "How many oranges can you mix from just two paints?"
+      },
+      {
+        "start": 3.5366999999999997,
+        "end": 8.718350000000001,
+        "image": "frames/04/2.svg",
+        "caption": "Get red and yellow paint, water, a brush and paper."
+      },
+      {
+        "start": 8.718350000000001,
+        "end": 12.29505,
+        "image": "frames/04/3.svg",
+        "caption": "Imagine a colour halfway between red and yellow."
+      },
+      {
+        "start": 12.29505,
+        "end": 16,
+        "image": "frames/04/4.svg",
+        "caption": "Add a little red to yellow. Label your first orange."
+      },
+      {
+        "start": 16,
+        "end": 21.5317,
+        "image": "frames/04/5.svg",
+        "caption": "Add equal amounts of red each time. Paint squares of the same size."
+      },
+      {
+        "start": 21.5317,
+        "end": 26.276699999999998,
+        "image": "frames/04/6.svg",
+        "caption": "Now use mostly red. Compare this orange with your first one."
+      },
+      {
+        "start": 26.276699999999998,
+        "end": 29.72755,
+        "image": "frames/04/7.svg",
+        "caption": "Sort your oranges. Which two look most alike?"
+      },
+      {
+        "start": 29.72755,
+        "end": 33.11,
+        "image": "frames/04/8.svg",
+        "caption": "How would you tell a friend exactly how to make your mix?"
+      },
+      {
+        "start": 33.11,
+        "end": 37.5467,
+        "image": "frames/04/9.svg",
+        "caption": "Name three oranges. Trade recipes and compare your results."
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "title": "Where Does Green Come From?",
+    "audio": "narration/lesson-05.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 4.386699999999999,
+        "image": "frames/05/1.svg",
+        "caption": "What do a lime, a leaf and a deep lake have in common?"
+      },
+      {
+        "start": 4.386699999999999,
+        "end": 9.546700000000001,
+        "image": "frames/05/2.svg",
+        "caption": "Get blue and yellow paint, a brush, a palette and clean water."
+      },
+      {
+        "start": 9.546700000000001,
+        "end": 12.2817,
+        "image": "frames/05/3.svg",
+        "caption": "Which paint do you think will take over faster?"
+      },
+      {
+        "start": 12.2817,
+        "end": 17.4184,
+        "image": "frames/05/4.svg",
+        "caption": "Add one dot of blue to yellow. Is the green still close to yellow?"
+      },
+      {
+        "start": 17.4184,
+        "end": 20.96835,
+        "image": "frames/05/5.svg",
+        "caption": "Add a second dot. Does it match a summer leaf?"
+      },
+      {
+        "start": 20.96835,
+        "end": 25.006700000000002,
+        "image": "frames/05/6.svg",
+        "caption": "Add more blue. Is the mix getting closer to teal?"
+      },
+      {
+        "start": 25.006700000000002,
+        "end": 28.8617,
+        "image": "frames/05/7.svg",
+        "caption": "Sort your samples from yellow-green to blue-green."
+      },
+      {
+        "start": 28.8617,
+        "end": 34.26505,
+        "image": "frames/05/8.svg",
+        "caption": "Compare the ends. Different amounts of the same paints made different greens."
+      },
+      {
+        "start": 34.26505,
+        "end": 38.3667,
+        "image": "frames/05/9.svg",
+        "caption": "Mix a green for each season. Explain your choices."
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "title": "A World of Blue",
+    "audio": "narration/lesson-06.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.52165,
+        "image": "frames/06/1.svg",
+        "caption": "How many blues can you spot around you?"
+      },
+      {
+        "start": 2.52165,
+        "end": 6.609999999999999,
+        "image": "frames/06/2.svg",
+        "caption": "Compare a lake with the sky above it. How do the blues differ?"
+      },
+      {
+        "start": 6.609999999999999,
+        "end": 10.593350000000001,
+        "image": "frames/06/3.svg",
+        "caption": "Paint a patch of pure blue. Save it for comparison."
+      },
+      {
+        "start": 10.593350000000001,
+        "end": 15.985,
+        "image": "frames/06/4.svg",
+        "caption": "Add white to make a lighter blue called a tint. Does it look like winter sky?"
+      },
+      {
+        "start": 15.985,
+        "end": 21.18665,
+        "image": "frames/06/5.svg",
+        "caption": "Mix a speck of black into fresh blue. Compare this darker shade."
+      },
+      {
+        "start": 21.18665,
+        "end": 27.15,
+        "image": "frames/06/6.svg",
+        "caption": "Try a touch of yellow or red. Can you shift blue toward green or violet?"
+      },
+      {
+        "start": 27.15,
+        "end": 30.71,
+        "image": "frames/06/7.svg",
+        "caption": "Paint a scene in blues. Where does the light hit?"
+      },
+      {
+        "start": 30.71,
+        "end": 34.28335,
+        "image": "frames/06/8.svg",
+        "caption": "How does the weather change reflections and shadows?"
+      },
+      {
+        "start": 34.28335,
+        "end": 37.89,
+        "image": "frames/06/9.svg",
+        "caption": "Name your set of blues. Why did you choose each one?"
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "title": "Brown Comes from Mixing",
+    "audio": "narration/lesson-07.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.35665,
+        "image": "frames/07/1.svg",
+        "caption": "Where can you find brown in nature?"
+      },
+      {
+        "start": 2.35665,
+        "end": 7.78165,
+        "image": "frames/07/2.svg",
+        "caption": "Compare bark, a leaf and soil. Which brown looks warmest?"
+      },
+      {
+        "start": 7.78165,
+        "end": 12.69335,
+        "image": "frames/07/3.svg",
+        "caption": "Set out red, yellow and blue paint. Keep them separate."
+      },
+      {
+        "start": 12.69335,
+        "end": 16.715,
+        "image": "frames/07/4.svg",
+        "caption": "Mix red and yellow to make orange. Save a sample."
+      },
+      {
+        "start": 16.715,
+        "end": 20.51665,
+        "image": "frames/07/5.svg",
+        "caption": "Stir in a speck of blue. Is the orange less vivid?"
+      },
+      {
+        "start": 20.51665,
+        "end": 26.00835,
+        "image": "frames/07/6.svg",
+        "caption": "Blue can take over fast. Add a little at a time and label each mix."
+      },
+      {
+        "start": 26.00835,
+        "end": 30.056649999999998,
+        "image": "frames/07/7.svg",
+        "caption": "Which brown has the most blue? Which still looks orange?"
+      },
+      {
+        "start": 30.056649999999998,
+        "end": 34.24665,
+        "image": "frames/07/8.svg",
+        "caption": "Match a piece of bark. Change one paint at a time."
+      },
+      {
+        "start": 34.24665,
+        "end": 38.3567,
+        "image": "frames/07/9.svg",
+        "caption": "Sketch with three browns. How did you show light and shade?"
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "title": "What Happens When We Add Black?",
+    "audio": "narration/lesson-08.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.01495,
+        "image": "frames/08/1.svg",
+        "caption": "Which paint changes most when you add black?"
+      },
+      {
+        "start": 3.01495,
+        "end": 6.5116,
+        "image": "frames/08/2.svg",
+        "caption": "Look in a dim corner. Can you still see colour?"
+      },
+      {
+        "start": 6.5116,
+        "end": 12.4333,
+        "image": "frames/08/3.svg",
+        "caption": "Get red, blue, yellow and black. Save each colour on its own."
+      },
+      {
+        "start": 12.4333,
+        "end": 17.1683,
+        "image": "frames/08/4.svg",
+        "caption": "Add a dot of black to red. Notice its value, or lightness."
+      },
+      {
+        "start": 17.1683,
+        "end": 20.81165,
+        "image": "frames/08/5.svg",
+        "caption": "Try blue. Can you tell dark blue from black?"
+      },
+      {
+        "start": 20.81165,
+        "end": 24.82665,
+        "image": "frames/08/6.svg",
+        "caption": "Try yellow. Did you expect it to turn olive green?"
+      },
+      {
+        "start": 24.82665,
+        "end": 29.8566,
+        "image": "frames/08/7.svg",
+        "caption": "Add black slowly. Too much can hide differences between colours."
+      },
+      {
+        "start": 29.8566,
+        "end": 34.845,
+        "image": "frames/08/8.svg",
+        "caption": "Look at a brown object in shadow. Would dark brown work better than black?"
+      },
+      {
+        "start": 34.845,
+        "end": 39.5833,
+        "image": "frames/08/9.svg",
+        "caption": "Paint four steps from light to dark. Record each mix."
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "title": "What Happens When We Add White?",
+    "audio": "narration/lesson-09.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.47335,
+        "image": "frames/09/1.svg",
+        "caption": "Can white paint make yellow look lighter?"
+      },
+      {
+        "start": 2.47335,
+        "end": 6.11165,
+        "image": "frames/09/2.svg",
+        "caption": "Compare a lemon and a sunflower. Which is paler?"
+      },
+      {
+        "start": 6.11165,
+        "end": 9.84165,
+        "image": "frames/09/3.svg",
+        "caption": "Add white to yellow. Keep plain yellow beside it."
+      },
+      {
+        "start": 9.84165,
+        "end": 14.76835,
+        "image": "frames/09/4.svg",
+        "caption": "Add the same amount of white each time. Does the colour fade?"
+      },
+      {
+        "start": 14.76835,
+        "end": 19.36665,
+        "image": "frames/09/5.svg",
+        "caption": "Use pale yellow for a bright spot. Where would darker yellow go?"
+      },
+      {
+        "start": 19.36665,
+        "end": 22.1275,
+        "image": "frames/09/6.svg",
+        "caption": "Does the lighter tint make your sketch look sunny?"
+      },
+      {
+        "start": 22.1275,
+        "end": 26.653350000000003,
+        "image": "frames/09/7.svg",
+        "caption": "White adds pigment. Water can let the white paper show through."
+      },
+      {
+        "start": 26.653350000000003,
+        "end": 31.805,
+        "image": "frames/09/8.svg",
+        "caption": "Try both methods. Compare the dry samples. Which covers the paper better?"
+      },
+      {
+        "start": 31.805,
+        "end": 34.9933,
+        "image": "frames/09/9.svg",
+        "caption": "When would you choose a tint over a watery wash?"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Why Does the Same Red Look Different?",
+    "audio": "narration/lesson-10.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.5467,
+        "image": "frames/10/1.svg",
+        "caption": "Why can two reds look so different?"
+      },
+      {
+        "start": 2.5467,
+        "end": 9.0017,
+        "image": "frames/10/2.svg",
+        "caption": "Get a brush, paper and red, yellow and blue paint. Save some pure red."
+      },
+      {
+        "start": 9.0017,
+        "end": 13.2734,
+        "image": "frames/10/3.svg",
+        "caption": "Find red objects. Do any look almost orange or purple?"
+      },
+      {
+        "start": 13.2734,
+        "end": 17.84835,
+        "image": "frames/10/4.svg",
+        "caption": "Make two patches of the same red. Change one thing in each."
+      },
+      {
+        "start": 17.84835,
+        "end": 20.87005,
+        "image": "frames/10/5.svg",
+        "caption": "Warm the first red with a dot of yellow."
+      },
+      {
+        "start": 20.87005,
+        "end": 25.4067,
+        "image": "frames/10/6.svg",
+        "caption": "Cool the second with a trace of blue. Stop before it turns purple."
+      },
+      {
+        "start": 25.4067,
+        "end": 30.01005,
+        "image": "frames/10/7.svg",
+        "caption": "Sort the reds from warm to cool. How many steps do you see?"
+      },
+      {
+        "start": 30.01005,
+        "end": 33.46,
+        "image": "frames/10/8.svg",
+        "caption": "Make a red colour card to match each object."
+      },
+      {
+        "start": 33.46,
+        "end": 36.2834,
+        "image": "frames/10/9.svg",
+        "caption": "Describe one red. Can a friend pick it out?"
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Mix Your Own Colour",
+    "audio": "narration/lesson-11.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.0383500000000003,
+        "image": "frames/11/1.svg",
+        "caption": "What feeling would your own colour suggest?"
+      },
+      {
+        "start": 3.0383500000000003,
+        "end": 7.2484,
+        "image": "frames/11/2.svg",
+        "caption": "Look at the sky, leaves or water for ideas."
+      },
+      {
+        "start": 7.2484,
+        "end": 11.041699999999999,
+        "image": "frames/11/3.svg",
+        "caption": "Choose a starting paint. Write down how much you use."
+      },
+      {
+        "start": 11.041699999999999,
+        "end": 15.325050000000001,
+        "image": "frames/11/4.svg",
+        "caption": "Add a second colour bit by bit. Paint a sample each time."
+      },
+      {
+        "start": 15.325050000000001,
+        "end": 18.2117,
+        "image": "frames/11/5.svg",
+        "caption": "How did the second colour change the hue?"
+      },
+      {
+        "start": 18.2117,
+        "end": 22.771700000000003,
+        "image": "frames/11/6.svg",
+        "caption": "Add white to a fresh sample. How did the lightness change?"
+      },
+      {
+        "start": 22.771700000000003,
+        "end": 26.6284,
+        "image": "frames/11/7.svg",
+        "caption": "Try a speck of red in green. Is it less vivid?"
+      },
+      {
+        "start": 26.6284,
+        "end": 31.1267,
+        "image": "frames/11/8.svg",
+        "caption": "Give your colour a name that reminds you of a place or a memory."
+      },
+      {
+        "start": 31.1267,
+        "end": 35.81,
+        "image": "frames/11/9.svg",
+        "caption": "Compare recipes with a friend. Which paint made the biggest difference?"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Sort Colours from Light to Dark",
+    "audio": "narration/lesson-12.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.7699499999999997,
+        "image": "frames/12/1.svg",
+        "caption": "Can you sort colours by value, from light to dark?"
+      },
+      {
+        "start": 3.7699499999999997,
+        "end": 8.6433,
+        "image": "frames/12/2.svg",
+        "caption": "Find the lightest and darkest blues. These are your end points."
+      },
+      {
+        "start": 8.6433,
+        "end": 13.2033,
+        "image": "frames/12/3.svg",
+        "caption": "Get five equal cards, blue paint and white paint."
+      },
+      {
+        "start": 13.2033,
+        "end": 16.9033,
+        "image": "frames/12/4.svg",
+        "caption": "Use the same blue in every mix for a fair test."
+      },
+      {
+        "start": 16.9033,
+        "end": 22.43995,
+        "image": "frames/12/5.svg",
+        "caption": "Add white in small steps. Aim for five evenly spaced blues."
+      },
+      {
+        "start": 22.43995,
+        "end": 27.2016,
+        "image": "frames/12/6.svg",
+        "caption": "Let the samples dry in the same light. Wet paint can look different."
+      },
+      {
+        "start": 27.2016,
+        "end": 30.53915,
+        "image": "frames/12/7.svg",
+        "caption": "Sort them from light to dark. Check each pair."
+      },
+      {
+        "start": 30.53915,
+        "end": 34.0633,
+        "image": "frames/12/8.svg",
+        "caption": "Squint a little. Where is the biggest jump?"
+      },
+      {
+        "start": 34.0633,
+        "end": 38.3633,
+        "image": "frames/12/9.svg",
+        "caption": "Paint your own five steps. Replace one blue to even them out."
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "title": "A White Wall in Sunlight",
+    "audio": "narration/lesson-13.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.8467,
+        "image": "frames/13/1.svg",
+        "caption": "Can a white wall show several colours at once?"
+      },
+      {
+        "start": 2.8467,
+        "end": 8.1334,
+        "image": "frames/13/2.svg",
+        "caption": "Stay in one spot. Find a white surface in both sun and shade."
+      },
+      {
+        "start": 8.1334,
+        "end": 11.230049999999999,
+        "image": "frames/13/3.svg",
+        "caption": "Does the brightest patch look creamy or cool?"
+      },
+      {
+        "start": 11.230049999999999,
+        "end": 15.40335,
+        "image": "frames/13/4.svg",
+        "caption": "Compare the shade. What changed besides brightness?"
+      },
+      {
+        "start": 15.40335,
+        "end": 19.58,
+        "image": "frames/13/5.svg",
+        "caption": "Light still reaches shadows. Can you spot blue or grey?"
+      },
+      {
+        "start": 19.58,
+        "end": 25.1567,
+        "image": "frames/13/6.svg",
+        "caption": "Hold coloured paper near a white sheet. Watch the reflected light along the edge."
+      },
+      {
+        "start": 25.1567,
+        "end": 29.50005,
+        "image": "frames/13/7.svg",
+        "caption": "Sort the shades by lightness. Where did the light come from?"
+      },
+      {
+        "start": 29.50005,
+        "end": 34.4917,
+        "image": "frames/13/8.svg",
+        "caption": "Paint the wall with three near-whites. Keep plain white beside them."
+      },
+      {
+        "start": 34.4917,
+        "end": 38.0034,
+        "image": "frames/13/9.svg",
+        "caption": "Why can a wall look different without changing its paint?"
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "title": "What Colour Is a Shadow?",
+    "audio": "narration/lesson-14.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 1.95505,
+        "image": "frames/14/1.svg",
+        "caption": "Are shadows always black?"
+      },
+      {
+        "start": 1.95505,
+        "end": 5.645,
+        "image": "frames/14/2.svg",
+        "caption": "Compare a shadow with the surface just outside it."
+      },
+      {
+        "start": 5.645,
+        "end": 10.15,
+        "image": "frames/14/3.svg",
+        "caption": "Light from the sky can make shadows on snow look blue-grey."
+      },
+      {
+        "start": 10.15,
+        "end": 15.0267,
+        "image": "frames/14/4.svg",
+        "caption": "Leaves can reflect light or let it through. Is the shade green?"
+      },
+      {
+        "start": 15.0267,
+        "end": 20.09335,
+        "image": "frames/14/5.svg",
+        "caption": "Move a coloured card near a shadow. Can you see its colour bounce back?"
+      },
+      {
+        "start": 20.09335,
+        "end": 24.48505,
+        "image": "frames/14/6.svg",
+        "caption": "Find the lightest part of one shadow. Why is it lighter?"
+      },
+      {
+        "start": 24.48505,
+        "end": 27.678350000000002,
+        "image": "frames/14/7.svg",
+        "caption": "Sort the colours by lightness, then by hue."
+      },
+      {
+        "start": 27.678350000000002,
+        "end": 31.67005,
+        "image": "frames/14/8.svg",
+        "caption": "Paint one shadow using two or three colours."
+      },
+      {
+        "start": 31.67005,
+        "end": 36.6567,
+        "image": "frames/14/9.svg",
+        "caption": "Which two sources of light affected your shadow? What clues did you find?"
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "title": "The Edges of Shadows",
+    "audio": "narration/lesson-15.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.53335,
+        "image": "frames/15/1.svg",
+        "caption": "How sharp is the edge of a shadow?"
+      },
+      {
+        "start": 2.53335,
+        "end": 6.7717,
+        "image": "frames/15/2.svg",
+        "caption": "Find the band where light turns to dark. How wide is it?"
+      },
+      {
+        "start": 6.7717,
+        "end": 11.47505,
+        "image": "frames/15/3.svg",
+        "caption": "Under a lamp, hold an object close to paper. Look at the edge."
+      },
+      {
+        "start": 11.47505,
+        "end": 16.6117,
+        "image": "frames/15/4.svg",
+        "caption": "Keep the lamp still. Lift the object. Does the blurry band grow?"
+      },
+      {
+        "start": 16.6117,
+        "end": 21.1967,
+        "image": "frames/15/5.svg",
+        "caption": "A light that looks larger can make a wider band of partial shade."
+      },
+      {
+        "start": 21.1967,
+        "end": 26.6767,
+        "image": "frames/15/6.svg",
+        "caption": "Trace one shadow. Are all parts of the object equally close to the paper?"
+      },
+      {
+        "start": 26.6767,
+        "end": 31.5567,
+        "image": "frames/15/7.svg",
+        "caption": "Measure the bands in millimetres. Sort them from sharp to soft."
+      },
+      {
+        "start": 31.5567,
+        "end": 34.991699999999994,
+        "image": "frames/15/8.svg",
+        "caption": "Draw both edges using the same dark grey."
+      },
+      {
+        "start": 34.991699999999994,
+        "end": 38.5334,
+        "image": "frames/15/9.svg",
+        "caption": "What did you change? How did it affect the edge?"
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Bright and Muted Colours",
+    "audio": "narration/lesson-16.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.00995,
+        "image": "frames/16/1.svg",
+        "caption": "Why do some colours stand out more than others?"
+      },
+      {
+        "start": 3.00995,
+        "end": 6.816599999999999,
+        "image": "frames/16/2.svg",
+        "caption": "Find a vivid and a muted version of one hue."
+      },
+      {
+        "start": 6.816599999999999,
+        "end": 10.273299999999999,
+        "image": "frames/16/3.svg",
+        "caption": "Is the first colour you notice also the lightest?"
+      },
+      {
+        "start": 10.273299999999999,
+        "end": 14.8083,
+        "image": "frames/16/4.svg",
+        "caption": "Muted colours can be light or dark. Can you find both?"
+      },
+      {
+        "start": 14.8083,
+        "end": 18.5783,
+        "image": "frames/16/5.svg",
+        "caption": "Mix in a dot of the opposite colour on the colour wheel."
+      },
+      {
+        "start": 18.5783,
+        "end": 22.2333,
+        "image": "frames/16/6.svg",
+        "caption": "Try a little orange in blue. Does the blue look duller?"
+      },
+      {
+        "start": 22.2333,
+        "end": 27.40165,
+        "image": "frames/16/7.svg",
+        "caption": "Sort the samples from vivid to muted. Keep their lightness similar."
+      },
+      {
+        "start": 27.40165,
+        "end": 32.174949999999995,
+        "image": "frames/16/8.svg",
+        "caption": "Paint the same flower twice. Change only the colour intensity."
+      },
+      {
+        "start": 32.174949999999995,
+        "end": 36.4516,
+        "image": "frames/16/9.svg",
+        "caption": "Which flower draws your eye? How could you use that in a poster?"
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "title": "Warm and Cool Colours",
+    "audio": "narration/lesson-17.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.51505,
+        "image": "frames/17/1.svg",
+        "caption": "Can a colour feel warm or cool?"
+      },
+      {
+        "start": 2.51505,
+        "end": 7.50505,
+        "image": "frames/17/2.svg",
+        "caption": "Find warm reds, oranges and yellows in autumn leaves."
+      },
+      {
+        "start": 7.50505,
+        "end": 12.421700000000001,
+        "image": "frames/17/3.svg",
+        "caption": "Look for cool blues, greens and purples in water or shade."
+      },
+      {
+        "start": 12.421700000000001,
+        "end": 16.47005,
+        "image": "frames/17/4.svg",
+        "caption": "Which warm colours suggest a sunny summer afternoon?"
+      },
+      {
+        "start": 16.47005,
+        "end": 19.32505,
+        "image": "frames/17/5.svg",
+        "caption": "Which blue would you choose for a winter morning?"
+      },
+      {
+        "start": 19.32505,
+        "end": 23.6617,
+        "image": "frames/17/6.svg",
+        "caption": "Put a warm colour beside a cool one. Do they stand out more?"
+      },
+      {
+        "start": 23.6617,
+        "end": 28.7217,
+        "image": "frames/17/7.svg",
+        "caption": "Sort your colours from warm to cool. Where does green fit?"
+      },
+      {
+        "start": 28.7217,
+        "end": 34.035,
+        "image": "frames/17/8.svg",
+        "caption": "Paint the same scene twice. Use warm colours, then cool ones."
+      },
+      {
+        "start": 34.035,
+        "end": 37.9984,
+        "image": "frames/17/9.svg",
+        "caption": "How did the mood change? Name two colours that helped."
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "title": "Why Do Distant Mountains Look Blue?",
+    "audio": "narration/lesson-18.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.8733500000000003,
+        "image": "frames/18/1.svg",
+        "caption": "Why do distant mountains sometimes look blue?"
+      },
+      {
+        "start": 2.8733500000000003,
+        "end": 7.851699999999999,
+        "image": "frames/18/2.svg",
+        "caption": "Compare trees nearby with a far ridge. Where is detail clearer?"
+      },
+      {
+        "start": 7.851699999999999,
+        "end": 12.5959,
+        "image": "frames/18/3.svg",
+        "caption": "Frame a mountain with paper. Find its lightest and darkest colours."
+      },
+      {
+        "start": 12.5959,
+        "end": 16.8067,
+        "image": "frames/18/4.svg",
+        "caption": "Sketch in layers. Give nearby shapes sharper edges."
+      },
+      {
+        "start": 16.8067,
+        "end": 22.936700000000002,
+        "image": "frames/18/5.svg",
+        "caption": "Far ridges often look paler. Artists call this atmospheric perspective."
+      },
+      {
+        "start": 22.936700000000002,
+        "end": 27.34,
+        "image": "frames/18/6.svg",
+        "caption": "Air scatters light. It can add a blue haze to the view."
+      },
+      {
+        "start": 27.34,
+        "end": 31.98005,
+        "image": "frames/18/7.svg",
+        "caption": "Compare clear and hazy days. When is contrast weaker?"
+      },
+      {
+        "start": 31.98005,
+        "end": 37.286699999999996,
+        "image": "frames/18/8.svg",
+        "caption": "Paint three ridges. Soften the contrast as they get farther away."
+      },
+      {
+        "start": 37.286699999999996,
+        "end": 41.1867,
+        "image": "frames/18/9.svg",
+        "caption": "Which ridge looks farthest? What gives you that clue?"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "title": "The Colours of Old Clothes",
+    "audio": "narration/lesson-19.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.2767,
+        "image": "frames/19/1.svg",
+        "caption": "What can a faded shirt tell you about its past?"
+      },
+      {
+        "start": 3.2767,
+        "end": 7.87335,
+        "image": "frames/19/2.svg",
+        "caption": "Compare a hidden seam with the outside. Which kept more colour?"
+      },
+      {
+        "start": 7.87335,
+        "end": 13.1817,
+        "image": "frames/19/3.svg",
+        "caption": "Sunlight breaks down some dyes. What if only half the shirt got sun?"
+      },
+      {
+        "start": 13.1817,
+        "end": 17.73505,
+        "image": "frames/19/4.svg",
+        "caption": "Washing can remove dye. How could you test that fairly?"
+      },
+      {
+        "start": 17.73505,
+        "end": 24.136699999999998,
+        "image": "frames/19/5.svg",
+        "caption": "Compare denim, cotton and wool. Different dyes can fade at different rates."
+      },
+      {
+        "start": 24.136699999999998,
+        "end": 28.65005,
+        "image": "frames/19/6.svg",
+        "caption": "Look at cuffs and knees. What happens where fabric rubs?"
+      },
+      {
+        "start": 28.65005,
+        "end": 32.4484,
+        "image": "frames/19/7.svg",
+        "caption": "Did the colour change family or just lose intensity?"
+      },
+      {
+        "start": 32.4484,
+        "end": 35.185050000000004,
+        "image": "frames/19/8.svg",
+        "caption": "Which faded fabrics look good together?"
+      },
+      {
+        "start": 35.185050000000004,
+        "end": 39.3534,
+        "image": "frames/19/9.svg",
+        "caption": "Sketch a patchwork. Why did you put those two pieces together?"
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "title": "Spot the Most Vivid Colour",
+    "audio": "narration/lesson-20.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.4233000000000002,
+        "image": "frames/20/1.svg",
+        "caption": "Can you spot the most vivid colour?"
+      },
+      {
+        "start": 2.4233000000000002,
+        "end": 5.12,
+        "image": "frames/20/2.svg",
+        "caption": "Which red has the least hint of grey?"
+      },
+      {
+        "start": 5.12,
+        "end": 9.0766,
+        "image": "frames/20/3.svg",
+        "caption": "Check the reds under the same light. Did you change your mind?"
+      },
+      {
+        "start": 9.0766,
+        "end": 12.97495,
+        "image": "frames/20/4.svg",
+        "caption": "Try yellow. A light yellow can still look dull."
+      },
+      {
+        "start": 12.97495,
+        "end": 16.2083,
+        "image": "frames/20/5.svg",
+        "caption": "Which blue looks closest to pure blue paint?"
+      },
+      {
+        "start": 16.2083,
+        "end": 21.18995,
+        "image": "frames/20/6.svg",
+        "caption": "Sort one colour family from vivid to muted. Which pair is tricky?"
+      },
+      {
+        "start": 21.18995,
+        "end": 25.726599999999998,
+        "image": "frames/20/7.svg",
+        "caption": "Add grey to a vivid colour. Does its lightness change too?"
+      },
+      {
+        "start": 25.726599999999998,
+        "end": 29.39165,
+        "image": "frames/20/8.svg",
+        "caption": "Ask a friend to sort five samples. Do you agree?"
+      },
+      {
+        "start": 29.39165,
+        "end": 33.15,
+        "image": "frames/20/9.svg",
+        "caption": "How did you tell the most vivid colour from the lightest?"
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "title": "Two Different Greens",
+    "audio": "narration/lesson-21.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.8899999999999997,
+        "image": "frames/21/1.svg",
+        "caption": "How many greens can you see in one garden?"
+      },
+      {
+        "start": 2.8899999999999997,
+        "end": 7.595000000000001,
+        "image": "frames/21/2.svg",
+        "caption": "Look at a young leaf in the light. Which paint would you start with?"
+      },
+      {
+        "start": 7.595000000000001,
+        "end": 11.3117,
+        "image": "frames/21/3.svg",
+        "caption": "Is an older leaf darker, or a little bluer too?"
+      },
+      {
+        "start": 11.3117,
+        "end": 15.5134,
+        "image": "frames/21/4.svg",
+        "caption": "Mix a green with lots of yellow. Test it on white paper."
+      },
+      {
+        "start": 15.5134,
+        "end": 19.6334,
+        "image": "frames/21/5.svg",
+        "caption": "Make a cooler green by adding blue a little at a time."
+      },
+      {
+        "start": 19.6334,
+        "end": 23.8917,
+        "image": "frames/21/6.svg",
+        "caption": "Compare both with a middle green. Which match your leaves?"
+      },
+      {
+        "start": 23.8917,
+        "end": 27.07835,
+        "image": "frames/21/7.svg",
+        "caption": "Step back. Can you still see the differences?"
+      },
+      {
+        "start": 27.07835,
+        "end": 31.0567,
+        "image": "frames/21/8.svg",
+        "caption": "Paint near and distant plants. Save each mix."
+      },
+      {
+        "start": 31.0567,
+        "end": 33.82,
+        "image": "frames/21/9.svg",
+        "caption": "How did two greens help you show distance?"
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "title": "Sunlight and Shade",
+    "audio": "narration/lesson-22.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.93165,
+        "image": "frames/22/1.svg",
+        "caption": "Can one yellow cloth look like two colours?"
+      },
+      {
+        "start": 2.93165,
+        "end": 6.51,
+        "image": "frames/22/2.svg",
+        "caption": "Compare a bright fold with a dark one where they meet."
+      },
+      {
+        "start": 6.51,
+        "end": 9.72335,
+        "image": "frames/22/3.svg",
+        "caption": "Move the cloth into shade. What changed?"
+      },
+      {
+        "start": 9.72335,
+        "end": 14.33665,
+        "image": "frames/22/4.svg",
+        "caption": "In sunlight, look for warm highlights and cool folds."
+      },
+      {
+        "start": 14.33665,
+        "end": 17.83,
+        "image": "frames/22/5.svg",
+        "caption": "Mix a yellow for each. Set them side by side."
+      },
+      {
+        "start": 17.83,
+        "end": 22.145000000000003,
+        "image": "frames/22/6.svg",
+        "caption": "Hold a white card across the shadow. Does it change too?"
+      },
+      {
+        "start": 22.145000000000003,
+        "end": 25.9267,
+        "image": "frames/22/7.svg",
+        "caption": "Which folds catch light bouncing off other surfaces?"
+      },
+      {
+        "start": 25.9267,
+        "end": 30.47665,
+        "image": "frames/22/8.svg",
+        "caption": "Paint two yellows. Change the lightness first, then the hue."
+      },
+      {
+        "start": 30.47665,
+        "end": 34.5,
+        "image": "frames/22/9.svg",
+        "caption": "Label them. How could you show folds in a yellow jacket?"
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "title": "Is This Green Warm or Cool?",
+    "audio": "narration/lesson-23.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.145,
+        "image": "frames/23/1.svg",
+        "caption": "Can one green look both warm and cool?"
+      },
+      {
+        "start": 3.145,
+        "end": 7.3100000000000005,
+        "image": "frames/23/2.svg",
+        "caption": "Make a yellow-green, a middle green and a blue-green."
+      },
+      {
+        "start": 7.3100000000000005,
+        "end": 11.628350000000001,
+        "image": "frames/23/3.svg",
+        "caption": "Put the middle green beside yellow-green. Which looks cooler?"
+      },
+      {
+        "start": 11.628350000000001,
+        "end": 15.54165,
+        "image": "frames/23/4.svg",
+        "caption": "Now put it beside blue-green. Which looks warmer?"
+      },
+      {
+        "start": 15.54165,
+        "end": 17.75,
+        "image": "frames/23/5.svg",
+        "caption": "Did you change the middle paint at all?"
+      },
+      {
+        "start": 17.75,
+        "end": 22.46165,
+        "image": "frames/23/6.svg",
+        "caption": "Warm and cool depend on what you compare. Describe both pairs."
+      },
+      {
+        "start": 22.46165,
+        "end": 26.503349999999998,
+        "image": "frames/23/7.svg",
+        "caption": "Mix two new greens. Keep their lightness close to the middle one."
+      },
+      {
+        "start": 26.503349999999998,
+        "end": 30.805,
+        "image": "frames/23/8.svg",
+        "caption": "Paint a warm landscape and a cool one. Compare the moods."
+      },
+      {
+        "start": 30.805,
+        "end": 33.8867,
+        "image": "frames/23/9.svg",
+        "caption": "How did the colour next door change what you saw?"
+      }
+    ]
+  },
+  {
+    "id": "24",
+    "title": "Pick a Warm Colour for a Room",
+    "audio": "narration/lesson-24.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.8084,
+        "image": "frames/24/1.svg",
+        "caption": "Which warm colour would you add to a room?"
+      },
+      {
+        "start": 2.8084,
+        "end": 7.19505,
+        "image": "frames/24/2.svg",
+        "caption": "Look for yellow, red and orange in the floor and furniture."
+      },
+      {
+        "start": 7.19505,
+        "end": 10.23835,
+        "image": "frames/24/3.svg",
+        "caption": "What could a splash of warm colour change?"
+      },
+      {
+        "start": 10.23835,
+        "end": 14.9117,
+        "image": "frames/24/4.svg",
+        "caption": "Sketch the room twice. Keep the window and furniture in place."
+      },
+      {
+        "start": 14.9117,
+        "end": 18.706699999999998,
+        "image": "frames/24/5.svg",
+        "caption": "Try orange in one sketch and a cool colour in the other."
+      },
+      {
+        "start": 18.706699999999998,
+        "end": 22.143349999999998,
+        "image": "frames/24/6.svg",
+        "caption": "Hold them at arm's length. What catches your eye?"
+      },
+      {
+        "start": 22.143349999999998,
+        "end": 25.31335,
+        "image": "frames/24/7.svg",
+        "caption": "Check your sample in daylight and under a lamp."
+      },
+      {
+        "start": 25.31335,
+        "end": 28.763350000000003,
+        "image": "frames/24/8.svg",
+        "caption": "Try using more or less of the warm colour."
+      },
+      {
+        "start": 28.763350000000003,
+        "end": 34.47,
+        "image": "frames/24/9.svg",
+        "caption": "Design a school reading corner. How do light and contrast support your choice?"
+      }
+    ]
+  },
+  {
+    "id": "25",
+    "title": "Pick a Cool Colour for the Sky",
+    "audio": "narration/lesson-25.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 4.29995,
+        "image": "frames/25/1.svg",
+        "caption": "What blue matches the sky? Always look away from the sun."
+      },
+      {
+        "start": 4.29995,
+        "end": 8.4633,
+        "image": "frames/25/2.svg",
+        "caption": "Where is the blue paler, up high or near the horizon?"
+      },
+      {
+        "start": 8.4633,
+        "end": 12.1616,
+        "image": "frames/25/3.svg",
+        "caption": "Pick from three cool colours to match each area."
+      },
+      {
+        "start": 12.1616,
+        "end": 15.3033,
+        "image": "frames/25/4.svg",
+        "caption": "Do clouds or leaves change how the blue looks?"
+      },
+      {
+        "start": 15.3033,
+        "end": 19.7716,
+        "image": "frames/25/5.svg",
+        "caption": "Frame a patch of sky with paper. Keep the sun outside the frame."
+      },
+      {
+        "start": 19.7716,
+        "end": 23.6183,
+        "image": "frames/25/6.svg",
+        "caption": "Blend deep blue into pale blue with no sharp line."
+      },
+      {
+        "start": 23.6183,
+        "end": 26.6008,
+        "image": "frames/25/7.svg",
+        "caption": "Check again later. Has the light changed?"
+      },
+      {
+        "start": 26.6008,
+        "end": 30.9683,
+        "image": "frames/25/8.svg",
+        "caption": "Add trees and roofs. Does the blue look different beside them?"
+      },
+      {
+        "start": 30.9683,
+        "end": 35.1666,
+        "image": "frames/25/9.svg",
+        "caption": "Describe today's sky. What would change on a snowy day?"
+      }
+    ]
+  },
+  {
+    "id": "26",
+    "title": "Can Colours Fool Us?",
+    "audio": "narration/lesson-26.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.3449999999999998,
+        "image": "frames/26/1.svg",
+        "caption": "Can you see colour on a blank card?"
+      },
+      {
+        "start": 2.3449999999999998,
+        "end": 6.6567,
+        "image": "frames/26/2.svg",
+        "caption": "Put a red square beside white paper in normal room light."
+      },
+      {
+        "start": 6.6567,
+        "end": 12.73005,
+        "image": "frames/26/3.svg",
+        "caption": "Look briefly at the red centre. Blink normally. Stop if it feels uncomfortable."
+      },
+      {
+        "start": 12.73005,
+        "end": 16.60835,
+        "image": "frames/26/4.svg",
+        "caption": "Look at the paper. You might see a pale blue-green shape."
+      },
+      {
+        "start": 16.60835,
+        "end": 20.4117,
+        "image": "frames/26/5.svg",
+        "caption": "Does the shape fade? That's an afterimage."
+      },
+      {
+        "start": 20.4117,
+        "end": 24.23335,
+        "image": "frames/26/6.svg",
+        "caption": "Rest your eyes. It's fine to skip this test."
+      },
+      {
+        "start": 24.23335,
+        "end": 28.59,
+        "image": "frames/26/7.svg",
+        "caption": "Your eyes adjust to red, so white may look tinted for a moment."
+      },
+      {
+        "start": 28.59,
+        "end": 33.90835,
+        "image": "frames/26/8.svg",
+        "caption": "Record the colour and how long it lasted. Seeing no change counts too."
+      },
+      {
+        "start": 33.90835,
+        "end": 37.2667,
+        "image": "frames/26/9.svg",
+        "caption": "Why did your view change while the paper stayed the same?"
+      }
+    ]
+  },
+  {
+    "id": "27",
+    "title": "Change the Background, Change the Colour?",
+    "audio": "narration/lesson-27.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.61835,
+        "image": "frames/27/1.svg",
+        "caption": "Can two identical greys look different?"
+      },
+      {
+        "start": 2.61835,
+        "end": 6.06585,
+        "image": "frames/27/2.svg",
+        "caption": "Cut two equal squares from the same grey paper."
+      },
+      {
+        "start": 6.06585,
+        "end": 9.8483,
+        "image": "frames/27/3.svg",
+        "caption": "Put one on black and one on white. Which looks lighter?"
+      },
+      {
+        "start": 9.8483,
+        "end": 13.3583,
+        "image": "frames/27/4.svg",
+        "caption": "Put both on the same background. Do they match now?"
+      },
+      {
+        "start": 13.3583,
+        "end": 16.72335,
+        "image": "frames/27/5.svg",
+        "caption": "Swap the backgrounds. What does that tell you?"
+      },
+      {
+        "start": 16.72335,
+        "end": 20.89,
+        "image": "frames/27/6.svg",
+        "caption": "Try orange on blue and on cream. What changes?"
+      },
+      {
+        "start": 20.89,
+        "end": 25.7033,
+        "image": "frames/27/7.svg",
+        "caption": "Lay one grey strip across both backgrounds. Compare its ends."
+      },
+      {
+        "start": 25.7033,
+        "end": 30.1567,
+        "image": "frames/27/8.svg",
+        "caption": "Design two backgrounds that make one patch look different."
+      },
+      {
+        "start": 30.1567,
+        "end": 35.1233,
+        "image": "frames/27/9.svg",
+        "caption": "This is simultaneous contrast. Try the snow shadow slider."
+      }
+    ]
+  },
+  {
+    "id": "28",
+    "title": "Find Three Different Reds",
+    "audio": "narration/lesson-28.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 5.038349999999999,
+        "image": "frames/28/1.svg",
+        "caption": "Compare a tomato, a rose and a brick. Are their reds the same?"
+      },
+      {
+        "start": 5.038349999999999,
+        "end": 7.72665,
+        "image": "frames/28/2.svg",
+        "caption": "Paint a sample for each in the same light."
+      },
+      {
+        "start": 7.72665,
+        "end": 12.715,
+        "image": "frames/28/3.svg",
+        "caption": "Compare the tomato and rose. Which looks more orange or purple?"
+      },
+      {
+        "start": 12.715,
+        "end": 15.17335,
+        "image": "frames/28/4.svg",
+        "caption": "What makes the brick look less vivid?"
+      },
+      {
+        "start": 15.17335,
+        "end": 18.85835,
+        "image": "frames/28/5.svg",
+        "caption": "Sort the reds by warmth, then by intensity."
+      },
+      {
+        "start": 18.85835,
+        "end": 23.321649999999998,
+        "image": "frames/28/6.svg",
+        "caption": "Change one paint at a time. Save the earlier mixes."
+      },
+      {
+        "start": 23.321649999999998,
+        "end": 26.1,
+        "image": "frames/28/7.svg",
+        "caption": "Name each colour without saying red."
+      },
+      {
+        "start": 26.1,
+        "end": 29.79665,
+        "image": "frames/28/8.svg",
+        "caption": "Sketch the objects. Show how their surfaces differ."
+      },
+      {
+        "start": 29.79665,
+        "end": 34.0033,
+        "image": "frames/28/9.svg",
+        "caption": "Can a friend match your colours to the objects? Which was hardest?"
+      }
+    ]
+  },
+  {
+    "id": "29",
+    "title": "Explore Colours Outdoors",
+    "audio": "narration/lesson-29.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.3708,
+        "image": "frames/29/1.svg",
+        "caption": "What colours are hiding outside your window?"
+      },
+      {
+        "start": 2.3708,
+        "end": 8.735,
+        "image": "frames/29/2.svg",
+        "caption": "Look away from the sun. Find a bright patch, some shade and a tiny spot of colour."
+      },
+      {
+        "start": 8.735,
+        "end": 12.51665,
+        "image": "frames/29/3.svg",
+        "caption": "Move to another safe spot. What stands out now?"
+      },
+      {
+        "start": 12.51665,
+        "end": 15.43665,
+        "image": "frames/29/4.svg",
+        "caption": "Compare the ground in light and shade."
+      },
+      {
+        "start": 15.43665,
+        "end": 19.34995,
+        "image": "frames/29/5.svg",
+        "caption": "Paint three small samples. Note the time and weather."
+      },
+      {
+        "start": 19.34995,
+        "end": 23.90495,
+        "image": "frames/29/6.svg",
+        "caption": "Add an object and its shadow. How do their colours compare?"
+      },
+      {
+        "start": 23.90495,
+        "end": 27.56495,
+        "image": "frames/29/7.svg",
+        "caption": "Step back. Which details blend together?"
+      },
+      {
+        "start": 27.56495,
+        "end": 31.915,
+        "image": "frames/29/8.svg",
+        "caption": "Sketch the view again using blocks of colour instead of outlines."
+      },
+      {
+        "start": 31.915,
+        "end": 35.1033,
+        "image": "frames/29/9.svg",
+        "caption": "What surprised you? How could you check tomorrow?"
+      }
+    ]
+  },
+  {
+    "id": "30",
+    "title": "Paint an Apple with Three Colours",
+    "audio": "narration/lesson-30.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.30335,
+        "image": "frames/30/1.svg",
+        "caption": "How can three colours make an apple look round?"
+      },
+      {
+        "start": 3.30335,
+        "end": 7.805,
+        "image": "frames/30/2.svg",
+        "caption": "Find the brightest spot, the middle shade and the darkest area."
+      },
+      {
+        "start": 7.805,
+        "end": 13.7967,
+        "image": "frames/30/3.svg",
+        "caption": "Test three pencils on scrap paper. Try a warm light colour and two reds."
+      },
+      {
+        "start": 13.7967,
+        "end": 17.8517,
+        "image": "frames/30/4.svg",
+        "caption": "Draw a faint outline. Mark the bright spot first."
+      },
+      {
+        "start": 17.8517,
+        "end": 21.651699999999998,
+        "image": "frames/30/5.svg",
+        "caption": "Curve your light strokes. Leave some white paper showing."
+      },
+      {
+        "start": 21.651699999999998,
+        "end": 24.326700000000002,
+        "image": "frames/30/6.svg",
+        "caption": "Wrap the middle red around the bright spot."
+      },
+      {
+        "start": 24.326700000000002,
+        "end": 27.995,
+        "image": "frames/30/7.svg",
+        "caption": "Deepen the shaded side. Blend the edges gently."
+      },
+      {
+        "start": 27.995,
+        "end": 32.7767,
+        "image": "frames/30/8.svg",
+        "caption": "Compare your drawing with the apple. Is the light coming from the right side?"
+      },
+      {
+        "start": 32.7767,
+        "end": 35.06,
+        "image": "frames/30/9.svg",
+        "caption": "Where would the apple cast a shadow?"
+      }
+    ]
+  },
+  {
+    "id": "31",
+    "title": "Mix the Colours of Today’s Sky",
+    "audio": "narration/lesson-31.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.9133,
+        "image": "frames/31/1.svg",
+        "caption": "Mix colours for today's sky. Look away from the sun."
+      },
+      {
+        "start": 3.9133,
+        "end": 8.986650000000001,
+        "image": "frames/31/2.svg",
+        "caption": "Compare the horizon with the sky above. Find warm light near clouds."
+      },
+      {
+        "start": 8.986650000000001,
+        "end": 15.328299999999999,
+        "image": "frames/31/3.svg",
+        "caption": "Get blue, white, yellow and red. Keep warm and cool mixes apart."
+      },
+      {
+        "start": 15.328299999999999,
+        "end": 18.95165,
+        "image": "frames/31/4.svg",
+        "caption": "Test pale blue on paper. Do you need more white?"
+      },
+      {
+        "start": 18.95165,
+        "end": 22.91995,
+        "image": "frames/31/5.svg",
+        "caption": "Mix a warm peach for the horizon. Keep it separate."
+      },
+      {
+        "start": 22.91995,
+        "end": 28.82665,
+        "image": "frames/31/6.svg",
+        "caption": "Try soft violet or grey for cloud shadows. Line up the three colours."
+      },
+      {
+        "start": 28.82665,
+        "end": 34.22995,
+        "image": "frames/31/7.svg",
+        "caption": "Paint a small sky. Change lightness slowly to show distance."
+      },
+      {
+        "start": 34.22995,
+        "end": 36.85995,
+        "image": "frames/31/8.svg",
+        "caption": "Has the view changed since you started?"
+      },
+      {
+        "start": 36.85995,
+        "end": 40.5633,
+        "image": "frames/31/9.svg",
+        "caption": "Note the date and weather. Compare with another day."
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "title": "Mix the Colours of Today’s Earth",
+    "audio": "narration/lesson-32.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 4.978350000000001,
+        "image": "frames/32/1.svg",
+        "caption": "Grandma watered the flowers. Why does the soil near the roots look darker?"
+      },
+      {
+        "start": 4.978350000000001,
+        "end": 9.588349999999998,
+        "image": "frames/32/2.svg",
+        "caption": "Compare the dry path, damp soil and pale grey stone."
+      },
+      {
+        "start": 9.588349999999998,
+        "end": 15.16005,
+        "image": "frames/32/3.svg",
+        "caption": "Put soil from one spot into two white dishes. Wet just one sample."
+      },
+      {
+        "start": 15.16005,
+        "end": 19.82335,
+        "image": "frames/32/4.svg",
+        "caption": "Which looks darker? Get paper, a brush and washable paint."
+      },
+      {
+        "start": 19.82335,
+        "end": 24.4817,
+        "image": "frames/32/5.svg",
+        "caption": "For dry soil, mix yellow ochre with a little brown and white."
+      },
+      {
+        "start": 24.4817,
+        "end": 27.1117,
+        "image": "frames/32/6.svg",
+        "caption": "Add more brown to show wet soil."
+      },
+      {
+        "start": 27.1117,
+        "end": 30.6217,
+        "image": "frames/32/7.svg",
+        "caption": "Mix white and a speck of black for the stone."
+      },
+      {
+        "start": 30.6217,
+        "end": 34.85835,
+        "image": "frames/32/8.svg",
+        "caption": "Paint the path. Add dark earth near the roots."
+      },
+      {
+        "start": 34.85835,
+        "end": 39.3767,
+        "image": "frames/32/9.svg",
+        "caption": "Show someone your painting. Where did the darkest brown come from?"
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "title": "Make a Colour Card for Your Family",
+    "audio": "narration/lesson-33.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 3.65835,
+        "image": "frames/33/1.svg",
+        "caption": "Make a card for someone you know. What reminds you of them?"
+      },
+      {
+        "start": 3.65835,
+        "end": 8.78005,
+        "image": "frames/33/2.svg",
+        "caption": "Look at fabrics and objects. What memories do their colours bring back?"
+      },
+      {
+        "start": 8.78005,
+        "end": 12.92005,
+        "image": "frames/33/3.svg",
+        "caption": "Mix samples. Compare their lightness and intensity."
+      },
+      {
+        "start": 12.92005,
+        "end": 17.46,
+        "image": "frames/33/4.svg",
+        "caption": "Choose a main colour, a second colour and a small accent."
+      },
+      {
+        "start": 17.46,
+        "end": 20.85335,
+        "image": "frames/33/5.svg",
+        "caption": "Sketch your plan. Leave room for a message."
+      },
+      {
+        "start": 20.85335,
+        "end": 25.6817,
+        "image": "frames/33/6.svg",
+        "caption": "Paint the largest area first. Let it dry before adding the accent."
+      },
+      {
+        "start": 25.6817,
+        "end": 28.91505,
+        "image": "frames/33/7.svg",
+        "caption": "Step back. Does the accent catch your eye?"
+      },
+      {
+        "start": 28.91505,
+        "end": 31.909999999999997,
+        "image": "frames/33/8.svg",
+        "caption": "Tell the person why you chose these colours."
+      },
+      {
+        "start": 31.909999999999997,
+        "end": 35.8834,
+        "image": "frames/33/9.svg",
+        "caption": "Which colour did they see first? Was it the one you expected?"
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "title": "A Little Colour Dictionary",
+    "audio": "narration/lesson-34.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 4.9817,
+        "image": "frames/34/1.svg",
+        "caption": "Start a colour dictionary. How can a name help someone picture a colour?"
+      },
+      {
+        "start": 4.9817,
+        "end": 9.0267,
+        "image": "frames/34/2.svg",
+        "caption": "Find a green that represents a leaf in light and shade."
+      },
+      {
+        "start": 9.0267,
+        "end": 14.8917,
+        "image": "frames/34/3.svg",
+        "caption": "Paint two samples. Label the object, hue, lightness and intensity."
+      },
+      {
+        "start": 14.8917,
+        "end": 17.52505,
+        "image": "frames/34/4.svg",
+        "caption": "Describe what makes your green different."
+      },
+      {
+        "start": 17.52505,
+        "end": 21.706699999999998,
+        "image": "frames/34/5.svg",
+        "caption": "Look at a grey stone. Can you see warm or cool hints?"
+      },
+      {
+        "start": 21.706699999999998,
+        "end": 25.6834,
+        "image": "frames/34/6.svg",
+        "caption": "Add the stone, a colour sample and a mixing recipe."
+      },
+      {
+        "start": 25.6834,
+        "end": 29.748350000000002,
+        "image": "frames/34/7.svg",
+        "caption": "Try a fallen leaf. Compare its orange with your green."
+      },
+      {
+        "start": 29.748350000000002,
+        "end": 33.678349999999995,
+        "image": "frames/34/8.svg",
+        "caption": "Sort by hue or lightness. Explain your rule."
+      },
+      {
+        "start": 33.678349999999995,
+        "end": 36.8234,
+        "image": "frames/34/9.svg",
+        "caption": "Can a friend find a colour from your description alone?"
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "title": "My Day in Colour",
+    "audio": "narration/lesson-35.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 2.2249499999999998,
+        "image": "frames/35/1.svg",
+        "caption": "What colours will you notice today?"
+      },
+      {
+        "start": 2.2249499999999998,
+        "end": 5.45165,
+        "image": "frames/35/2.svg",
+        "caption": "Sketch a morning colour. Write down the time."
+      },
+      {
+        "start": 5.45165,
+        "end": 9.8833,
+        "image": "frames/35/3.svg",
+        "caption": "Compare a bright object and its shadow. Has either changed?"
+      },
+      {
+        "start": 9.8833,
+        "end": 15.4116,
+        "image": "frames/35/4.svg",
+        "caption": "At noon, find a new colour. Note the weather and where light comes from."
+      },
+      {
+        "start": 15.4116,
+        "end": 20.20165,
+        "image": "frames/35/5.svg",
+        "caption": "Revisit a familiar view. Check shadows and reflected light."
+      },
+      {
+        "start": 20.20165,
+        "end": 24.0666,
+        "image": "frames/35/6.svg",
+        "caption": "Compare an evening colour with the morning in the same spot."
+      },
+      {
+        "start": 24.0666,
+        "end": 28.039949999999997,
+        "image": "frames/35/7.svg",
+        "caption": "Sort by time. Where did lightness change most?"
+      },
+      {
+        "start": 28.039949999999997,
+        "end": 33.399950000000004,
+        "image": "frames/35/8.svg",
+        "caption": "Explain one change using time, weather or a nearby surface."
+      },
+      {
+        "start": 33.399950000000004,
+        "end": 37.8933,
+        "image": "frames/35/9.svg",
+        "caption": "Tell your day's story in three colours. Which one sums it up?"
+      }
+    ]
+  },
+  {
+    "id": "36",
+    "title": "My Mini Art Show",
+    "audio": "narration/lesson-36.mp3",
+    "slides": [
+      {
+        "start": 0,
+        "end": 4.3533,
+        "image": "frames/36/1.svg",
+        "caption": "Plan a small show. Choose three pieces that tell a story."
+      },
+      {
+        "start": 4.3533,
+        "end": 8.645,
+        "image": "frames/36/2.svg",
+        "caption": "Try different orders. How does the first piece affect the next?"
+      },
+      {
+        "start": 8.645,
+        "end": 13.45165,
+        "image": "frames/36/3.svg",
+        "caption": "Pick a centrepiece. How does its strongest colour draw the eye?"
+      },
+      {
+        "start": 13.45165,
+        "end": 17.51495,
+        "image": "frames/36/4.svg",
+        "caption": "Check the background. Give each piece enough space."
+      },
+      {
+        "start": 17.51495,
+        "end": 23.025,
+        "image": "frames/36/5.svg",
+        "caption": "Hang the work at eye level. Add a title and one observation to each."
+      },
+      {
+        "start": 23.025,
+        "end": 28.35495,
+        "image": "frames/36/6.svg",
+        "caption": "Practise explaining one choice using hue, lightness or intensity."
+      },
+      {
+        "start": 28.35495,
+        "end": 33.018299999999996,
+        "image": "frames/36/7.svg",
+        "caption": "Ask a visitor what connects the pieces. Listen first."
+      },
+      {
+        "start": 33.018299999999996,
+        "end": 36.04495,
+        "image": "frames/36/8.svg",
+        "caption": "What would you change after hearing their ideas?"
+      },
+      {
+        "start": 36.04495,
+        "end": 40.627,
+        "image": "frames/36/9.svg",
+        "caption": "Which experiment would you try again? What new question would you ask?"
+      }
+    ]
+  }
+]
