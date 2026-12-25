@@ -21,7 +21,7 @@
     video.removeEventListener('play',preventPlay);
     screen.remove();
     window.unlockEpisode = null;
-    window.kidsCloudAttach(video);
+
     return true;
   };
 })();
@@ -179,7 +179,7 @@
   }
 
   function boot() {
-    if (window.unlockEpisode) return;
+    if (window.unlockEpisode || /lesson-\d\d/.test(location.pathname)) return;
     var list = document.querySelectorAll('video');
     for (var i = 0; i < list.length; i++) attachVideo(list[i]);
   }
@@ -195,6 +195,6 @@
 
 if (/\/lesson-\d\d(-bilingual)?\.html$/.test(location.pathname)) {
   const playScript = document.createElement('script');
-  playScript.src = 'play.js';
+  playScript.src = 'play.js?v=slides1';
   document.head.append(playScript);
 }

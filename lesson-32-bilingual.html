@@ -47,12 +47,12 @@
   </div>
 </div>
 <div class="stage">
-  <video id="v" controls playsinline preload="metadata" poster="lesson-32.jpg">
-    <source id="src" src="lesson-32.mp4" type="video/mp4">
+  <video id="v" controls playsinline preload="metadata" data-local-poster="lesson-32.jpg">
+    <source id="src" data-local-src="lesson-32.mp4" type="video/mp4">
   </video>
   <div class="subs" id="subs"></div>
 </div>
-<div class="hint">点击按钮切换语言（音轨 + 字幕）</div>
+<div class="hint">点击上方按钮切换语言</div>
 <script>
 const video = document.getElementById('v');
 const src = document.getElementById('src');
@@ -101,33 +101,10 @@ function updateSubs() {
   subs.innerHTML = hit ? `<span>${hit.text}</span>` : '';
 }
 
-function setLang(lang) {
-  if (lang === currentLang) return;
-  const t = video.currentTime || 0;
-  const playing = !video.paused;
-  btnZh.classList.toggle('active', lang === 'zh');
-  btnEn.classList.toggle('active', lang === 'en');
-  var file = (lang === 'en') ? 'lesson-32-en.mp4' : 'lesson-32.mp4';
-  var url = (window.kidsCloudSrc && window.kidsCloudSrc(file)) || file;
-  src.src = url;
-  video.src = url;
-  video.load();
-  if (window.kidsCloudAttach) window.kidsCloudAttach(video, file);
-  currentLang = lang;
-  const onReady = () => {
-    video.currentTime = Math.min(t, (video.duration || 999) - 0.3);
-    if (playing) video.play().catch(()=>{});
-    video.removeEventListener('loadeddata', onReady);
-  };
-  video.addEventListener('loadeddata', onReady);
-}
-
-btnZh.addEventListener('click', () => setLang('zh'));
-btnEn.addEventListener('click', () => setLang('en'));
 video.addEventListener('timeupdate', updateSubs);
 video.addEventListener('seeked', updateSubs);
 init();
 </script>
-<script src="cloud-media.js"></script>
+<script src="cloud-media.js?v=slides1"></script>
 </body>
 </html>
