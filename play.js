@@ -15,21 +15,10 @@
   (home ? $('.wrap') : document.body).prepend(bar);
   const style = document.createElement('style');
   style.textContent = `
-    .picker,.lab-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+    .picker{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
     .picker{padding:12px;justify-content:flex-end}
-    .picker button,#lab button{cursor:pointer;font:700 17px/1.3 sans-serif;border:1px solid #d9c9b9;background:white;color:#352740;border-radius:24px;min-height:46px;padding:10px 16px}
-    .picker [aria-pressed=true],#lab [aria-pressed=true]{background:#412f62;color:white}
-    #lab{background:#eee8fc;color:#322349;padding:18px;border-radius:24px;margin:18px auto;text-align:center;max-width:680px}
-    #lab h2{margin:0 0 14px;font-size:25px}
-    #lab p{font-size:18px;color:inherit;margin:14px auto}
-    #lab i{display:block;height:52px;border-radius:16px;margin-bottom:6px}
-    #lab button:has(i){border-radius:20px;min-width:26%;padding:8px}
-    #lab output{display:block;margin:12px;font:bold 19px sans-serif}
-    #lab .sample{display:flex;overflow:hidden;margin:18px auto;border-radius:16px}
-    #lab .sample div{display:grid;place-items:center;flex:1;height:106px}
-    #lab input{display:block;width:92%;margin:8px auto;height:32px;accent-color:#412f62}
-    #lab summary{cursor:pointer;font-weight:bold;padding:10px}
-    #lab textarea{width:95%;font:16px sans-serif;margin:10px auto;display:block}
+    .picker button{cursor:pointer;font:700 17px/1.3 sans-serif;border:1px solid #d9c9b9;background:white;color:#352740;border-radius:24px;min-height:46px;padding:10px 16px}
+    .picker [aria-pressed=true]{background:#412f62;color:white}
     .guide{max-width:480px;margin:auto;text-align:center;padding:6px 12px;font:17px/1.4 sans-serif}
     .guide button{padding:12px;background:#ffe29c;border:0;border-radius:18px;font:bold 16px sans-serif;cursor:pointer;margin:2px}
     .guide p{margin:8px auto}
@@ -46,79 +35,6 @@
     .lesson-heading{text-align:center;margin:12px;font:700 18px/1.4 sans-serif}
   `;
   document.head.append(style);
-  const lab = document.createElement('section');
-  lab.id = 'lab';
-  let mode = Number(number || 1) <= 11 ? 0 : Number(number) <= 25 ? 1 : 2;
-  const levels = [50,50,50];
-  const predictions = [-1,-1,-1], notes = ['','',''];
-  function draw() {
-    const labels = t(['冰场灯光','雪地阴影','校园海报'],['Rink lights','Snow shadows','School poster']);
-    const tasks = t([
-      '冰场舞台上有红、绿两盏灯。保持绿光不变，把红光从 0% 调到 100%。两束光重叠处会变成什么颜色？',
-      '操场上两块雪样的中心都是同一种灰色。把右边的背景调亮，哪个中心看起来更暗？',
-      '为学校科学展设计海报。背景逐渐变亮时，白色小字与背景的对比度会怎样变化？'
-    ],[
-      'A rink has red and green spotlights. Keep green at full power. Predict the overlap as red rises from 0% to 100%.',
-      'Two snow samples in a schoolyard have identical grey centres. Brighten the right surround. Which centre will look darker?',
-      'Design a science fair poster. As you lighten the blue background, what happens to the contrast of small white text?'
-    ]);
-    const choices = t([['变成橙色','变成黄色','变成白色'],['右边','左边','一定一样亮'],['升高','不变','降低']],
-      [['Turns orange','Turns yellow','Turns white'],['Right','Left','Always identical'],['Increases','Stays constant','Decreases']]);
-    const controls = t(['红光强度','右边背景亮度','蓝色背景亮度'],['Red intensity','Right surround lightness','Blue lightness']);
-    const tips = t([
-      '红光和绿光相加产生黄光。屏幕模拟的是光，不是颜料。试试 0%、50%、100%，记录 RGB 数值。',
-      '右边通常显得更暗。对比效应会改变感受，但两个中心的 RGB 数值始终相同。找出两个背景相同的位置。',
-      '背景越亮，白字对比度越低。普通文字的 WCAG AA 标准为至少 4.5 比 1。找出还能达标的最亮背景。'
-    ],[
-      'Red plus green light makes yellow. This is additive light mixing, unlike paint. Record the RGB values at 0%, 50% and 100%.',
-      'The right centre often looks darker. Surrounding light changes perception while both centres stay at RGB (142, 142, 142). Find the setting where the surrounds match.',
-      'White text loses contrast as the background gets lighter. WCAG AA calls for at least 4.5 to 1 for ordinary text. Find the lightest passing background.'
-    ]);
-    lab.innerHTML = `<h2>${t('色彩实验室','Colour Lab')}</h2>
-      <div class="lab-row tabs">${labels.map((s,i)=>'<button aria-pressed="'+(mode===i)+'">'+s+'</button>').join('')}</div>
-      <p>${tasks[mode]}</p>
-      <div class="lab-row guesses">${choices[mode].map((s,i)=>'<button aria-pressed="'+(predictions[mode]===i)+'">'+s+'</button>').join('')}</div>
-      <div class="sample"></div>
-      <label>${controls[mode]} <b></b><input type="range" min="0" max="100" value="${levels[mode]}"></label>
-      <output></output><p class="result" aria-live="polite"></p>
-      <details><summary>${t('实验笔记 · 比较两次测量并解释结果','Lab notes · Compare two readings and explain the result')}</summary>
-      <textarea rows="3" aria-label="${t('实验笔记','Lab notes')}"></textarea>
-      <small>${t('笔记仅保留到离开本页。','Copy your notes before leaving this page.')}</small></details>`;
-    const slider = lab.querySelector('input'), sample = lab.querySelector('.sample');
-    function update() {
-      const v = levels[mode] = Number(slider.value);
-      lab.querySelector('b').textContent = v+'%';
-      const red = Math.round(v*2.55+1e-8);
-      const blue = [0.12,0.35,0.88].map(c=>Math.round(255*(v<=50 ? c*v/50 : c+(1-c)*(v-50)/50)));
-      const luminance = blue.reduce((sum,c,i)=>{
-        const s=c/255;
-        return sum+[.2126,.7152,.0722][i]*(s<=.04045?s/12.92:((s+.055)/1.055)**2.4);
-      },0);
-      const ratio = 1.05/(.05+luminance);
-      sample.innerHTML = [
-        '<div style="background:rgb('+red+',255,0)"></div>',
-        [20,v].map(l=>'<div style="background:hsl(0 0% '+l+'%)"><span style="width:42px;height:42px;background:#8e8e8e"></span></div>').join(''),
-        '<div style="background:rgb('+blue.join(',')+');color:white">'+t('校园科学展','Science Fair')+'</div>'
-      ][mode];
-      lab.querySelector('output').textContent = ['RGB ('+red+', 255, 0)',t('背景亮度 ','Surrounds ' )+'20% / '+v+'%',ratio.toFixed(2)+' ∶ 1 · '+(ratio>=4.5?t('达标','Pass'):t('对比度不足','Below AA'))][mode];
-    }
-    slider.oninput=update;
-    update();
-    const area = lab.querySelector('textarea');
-    area.value=notes[mode];
-    area.oninput=()=>notes[mode]=area.value;
-    lab.querySelectorAll('.tabs button').forEach((button,i)=>button.onclick=()=>{
-      mode=i;draw();lab.querySelectorAll('.tabs button')[i].focus();
-    });
-    function check() {
-      lab.querySelectorAll('.guesses button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===predictions[mode])));
-      lab.querySelector('.result').textContent = predictions[mode] < 0 ?
-        t('先预测，再拖动滑块验证。','Make a prediction, then test it with the slider.') :
-        (predictions[mode] === [1,0,2][mode] ? t('预测正确！','Good prediction! ') : t('再看一看。','Look again. '))+tips[mode];
-    }
-    lab.querySelectorAll('.guesses button').forEach((button,i)=>button.onclick=()=>{predictions[mode]=i;check()});
-    check();
-  }
   let syncGuide = () => {};
   if (number) {
     const video = $('video');
@@ -236,13 +152,11 @@
   }
 
   if (home) {
-    $('.hero').after(lab);
     $('.card[href="lesson-32.html"]').href = 'lesson-32-bilingual.html';
   } else {
     const heading = document.createElement('div');
     heading.className = 'lesson-heading';
     $('.top').after(heading);
-    document.body.append(lab);
   }
   const gate = document.createElement('form');
   if (window.unlockEpisode) {
@@ -261,6 +175,39 @@
         status.textContent = t('请用 HTTPS 打开网站。','Please open the site over HTTPS.');
       }
     };
+  }
+  // Watch, New words and Play for each lesson (extras.js)
+  let extras = () => {};
+  if (number) {
+    const box = document.createElement('main'), nav = document.createElement('nav');
+    box.className = 'kx'; nav.className = 'kn'; box.hidden = nav.hidden = true;
+    document.body.append(box, nav);
+    const hide = document.createElement('style');
+    hide.textContent = 'body{padding-bottom:96px!important}body.kc .lesson-heading~:not(.kx,.kn){display:none!important}body.kc{background:#fdf5e6!important}body.kc :is(video,.stage,.langs,.hint,.guide){display:none!important}body.kc .top a{color:#6b3d00!important}body.kc .lesson-heading{color:#35271b}';
+    document.head.append(hide);
+    const icon = d => '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+d+'"/></svg>';
+    const tabs = [['watch','观看','Watch','M8 5l11 7-11 7z'],['words','生词','New words','M4 8h12v12H4zM8 4h12v12'],['play','游戏','Play','M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z']];
+    let view = 'watch', shown = '';
+    extras = () => {
+      if (!window.KC || window.unlockEpisode) return;
+      nav.hidden = false;
+      nav.innerHTML = tabs.map(([id,zh,en,d]) => '<button data-v="'+id+'" aria-pressed="'+(view===id)+'">'+icon(d)+t(zh,en)+'</button>').join('');
+      nav.querySelectorAll('button').forEach(b => b.onclick = () => {
+        if (view === b.dataset.v) return;
+        view = b.dataset.v; $('video').pause(); $('.guide audio').pause(); VOICE.stop();
+        try { speechSynthesis.cancel(); } catch {}
+        extras(); scrollTo(0,0);
+      });
+      document.body.classList.toggle('kc', view !== 'watch');
+      box.hidden = view === 'watch';
+      $('.lesson-heading').textContent = document.title;
+      if (shown === view+english) return;
+      shown = view+english; KC.english = english;
+      view === 'watch' ? box.replaceChildren() : KC[view](box, Number(number));
+    };
+    const file = document.createElement('script');
+    file.src = 'extras.js'; file.onload = () => extras();
+    document.head.append(file);
   }
   function render() {
     if (window.unlockEpisode) {
@@ -299,7 +246,7 @@
       $('.lesson-heading').textContent = document.title;
     }
     syncGuide();
-    draw();
+    extras();
   }
   [...bar.children].forEach((b,i) => b.onclick = () => {
     english = !!i;
